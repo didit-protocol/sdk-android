@@ -5,7 +5,7 @@ A lightweight Android SDK for identity verification. Server-driven, minimal conf
 ## Requirements
 
 - Android API level 23+ (Android 6.0 Marshmallow and above)
-- Kotlin 2.1+ (the 4.16.1 libraries are compiled with Kotlin 2.1, which Kotlin 1.9 compilers cannot read)
+- Kotlin 2.1+ (the 4.16.2 libraries are compiled with Kotlin 2.1, which Kotlin 1.9 compilers cannot read)
 - Jetpack Compose (included as a transitive dependency)
 
 ### Feature Availability by API Level
@@ -79,7 +79,7 @@ Add the SDK dependency to your app's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("me.didit:didit-sdk:4.16.1")
+    implementation("me.didit:didit-sdk:4.16.2")
 }
 ```
 
@@ -87,7 +87,7 @@ Or if using `build.gradle` (Groovy):
 
 ```groovy
 dependencies {
-    implementation "me.didit:didit-sdk:4.16.1"
+    implementation "me.didit:didit-sdk:4.16.2"
 }
 ```
 
