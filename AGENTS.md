@@ -10,6 +10,10 @@ read.
 - Never publish customer or prospect names, organization names, contact names,
   email addresses, account or session identifiers, private support details,
   private tracker keys, or links to private repositories and internal tools.
+- Allowed: Didit's own published role addresses (`privacy@didit.me`) and notices
+  a bundled third-party license requires verbatim (for example, the SIL OFL
+  copyright line of a bundled font); never a customer's, prospect's, or
+  individual's address.
 - Describe reports generically, for example "a physical-device report" or "an
   integrator", and keep the identifiable source only in the private tracker.
 - Before posting, pushing, or tagging, review the full text and inspect artifact
