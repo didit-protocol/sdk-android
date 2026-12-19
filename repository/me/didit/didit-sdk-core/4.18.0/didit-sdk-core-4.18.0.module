@@ -42,11 +42,11 @@
         {
           "name": "didit-sdk-core-4.18.0.aar",
           "url": "didit-sdk-core-4.18.0.aar",
-          "size": 18810510,
-          "sha512": "71aa7440e30599ce9c8ec9d409ea3464075d4272e4b5650d97a97d1cf133e4a0c1e7d7809c5fa7dfcfae111d26f0d22470e3374b32e22004d913ac0f52ef3fe8",
-          "sha256": "3e23bd3437bd3d6604279528b700709a7ce26f43644898f1da654acdcd7c2e8d",
-          "sha1": "63a4a93c74d50ea2b7348d988ca018ff2706dc4d",
-          "md5": "e8258c975de2d91c009f4dcdd7b6b336"
+          "size": 18812229,
+          "sha512": "837d76039c98f121ced98e9547cef78c6ff50df1c18cd68e7cef22f536d7fec04880898cdc7a203603ad91e3d35944cf4eaf30c6ddbec69de1d7be2a393f42d8",
+          "sha256": "af902cf2d55d5390f44f2e8074d766640614e0e8f8b91090e41d57955efe970c",
+          "sha1": "6ee8c8cd2945d4411f272f46bc0fcf4e029fb207",
+          "md5": "8df9b8f6a57ce1e5dbf398cef754232d"
         }
       ]
     },
@@ -294,11 +294,11 @@
         {
           "name": "didit-sdk-core-4.18.0.aar",
           "url": "didit-sdk-core-4.18.0.aar",
-          "size": 18810510,
-          "sha512": "71aa7440e30599ce9c8ec9d409ea3464075d4272e4b5650d97a97d1cf133e4a0c1e7d7809c5fa7dfcfae111d26f0d22470e3374b32e22004d913ac0f52ef3fe8",
-          "sha256": "3e23bd3437bd3d6604279528b700709a7ce26f43644898f1da654acdcd7c2e8d",
-          "sha1": "63a4a93c74d50ea2b7348d988ca018ff2706dc4d",
-          "md5": "e8258c975de2d91c009f4dcdd7b6b336"
+          "size": 18812229,
+          "sha512": "837d76039c98f121ced98e9547cef78c6ff50df1c18cd68e7cef22f536d7fec04880898cdc7a203603ad91e3d35944cf4eaf30c6ddbec69de1d7be2a393f42d8",
+          "sha256": "af902cf2d55d5390f44f2e8074d766640614e0e8f8b91090e41d57955efe970c",
+          "sha1": "6ee8c8cd2945d4411f272f46bc0fcf4e029fb207",
+          "md5": "8df9b8f6a57ce1e5dbf398cef754232d"
         }
       ]
     }
