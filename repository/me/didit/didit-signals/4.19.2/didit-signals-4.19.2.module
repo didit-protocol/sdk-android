@@ -1,0 +1,115 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.didit",
+    "module": "didit-signals",
+    "version": "4.19.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.10"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-core",
+          "version": {
+            "requires": "4.19.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "didit-signals-4.19.2.aar",
+          "url": "didit-signals-4.19.2.aar",
+          "size": 401262,
+          "sha512": "7c37d97d842440090afc89307fc88233af16c23a05a01d8f4240b226f0ee5976f81b835ba6424cbec3657c183bffc5c0ac19983ddd0d9ed0521f8de8b3960171",
+          "sha256": "04dda215559db176390529d3e52063cdaea20bed574a60ecad17399bbc1305d7",
+          "sha1": "46976af6a73815da186523505c48df75b47ca03b",
+          "md5": "d06611316228f7868b7320d5a7f7b74e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.10"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-core",
+          "version": {
+            "requires": "4.19.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "didit-signals-4.19.2.aar",
+          "url": "didit-signals-4.19.2.aar",
+          "size": 401262,
+          "sha512": "7c37d97d842440090afc89307fc88233af16c23a05a01d8f4240b226f0ee5976f81b835ba6424cbec3657c183bffc5c0ac19983ddd0d9ed0521f8de8b3960171",
+          "sha256": "04dda215559db176390529d3e52063cdaea20bed574a60ecad17399bbc1305d7",
+          "sha1": "46976af6a73815da186523505c48df75b47ca03b",
+          "md5": "d06611316228f7868b7320d5a7f7b74e"
+        }
+      ]
+    }
+  ]
+}
