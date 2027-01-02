@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.didit",
+    "module": "didit-sdk",
+    "version": "4.19.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-core",
+          "version": {
+            "requires": "4.19.3"
+          }
+        },
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-nfc",
+          "version": {
+            "requires": "4.19.3"
+          }
+        },
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-wallet",
+          "version": {
+            "requires": "4.19.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "didit-sdk-4.19.3.aar",
+          "url": "didit-sdk-4.19.3.aar",
+          "size": 989,
+          "sha512": "46a03012e62e40654704ce1e2e18d43041c5602970eeede3899027d8a6c080945d4a809d13487108ff17a8eb287caa041998f44637842e587ca48fe5e369ddcd",
+          "sha256": "d057292fd3955b25b3ad7905d51abd31d711bffdce53f1c44318ca722028206a",
+          "sha1": "794bdf59697a0cbb3f80fafc5c3b82998ca2edfc",
+          "md5": "bb3cd9d7fcdf5be329761cdee02653dd"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-core",
+          "version": {
+            "requires": "4.19.3"
+          }
+        },
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-nfc",
+          "version": {
+            "requires": "4.19.3"
+          }
+        },
+        {
+          "group": "me.didit",
+          "module": "didit-sdk-wallet",
+          "version": {
+            "requires": "4.19.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "didit-sdk-4.19.3.aar",
+          "url": "didit-sdk-4.19.3.aar",
+          "size": 989,
+          "sha512": "46a03012e62e40654704ce1e2e18d43041c5602970eeede3899027d8a6c080945d4a809d13487108ff17a8eb287caa041998f44637842e587ca48fe5e369ddcd",
+          "sha256": "d057292fd3955b25b3ad7905d51abd31d711bffdce53f1c44318ca722028206a",
+          "sha1": "794bdf59697a0cbb3f80fafc5c3b82998ca2edfc",
+          "md5": "bb3cd9d7fcdf5be329761cdee02653dd"
+        }
+      ]
+    }
+  ]
+}
